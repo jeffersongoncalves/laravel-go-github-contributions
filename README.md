@@ -2,6 +2,10 @@
 
 # Laravel Go GitHub Contributions
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-github-contributions?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-github-contributions/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-github-contributions/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-github-contributions/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-github-contributions?style=flat-square)](LICENSE.md)
+
 GitHub contribution calendar for [Laravel for Go](https://go.laravel.com):
 
 - one GraphQL call per login;
